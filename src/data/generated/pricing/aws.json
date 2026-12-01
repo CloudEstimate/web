@@ -1,6 +1,6 @@
 {
   "cloud": "aws",
-  "retrieved_at": "2026-11-30T10:42:15.625Z",
+  "retrieved_at": "2026-12-01T18:10:59.122Z",
   "regions": {
     "us-east-1": {
       "compute": {
@@ -371,7 +371,7 @@
       "storage": {
         "ssd_gb_month_usd": 0.08,
         "hdd_gb_month_usd": 0.045,
-        "nvme_gb_month_usd": 0.125,
+        "nvme_gb_month_usd": 0.25,
         "object_gb_month_usd": 0.023
       },
       "other": {
@@ -557,7 +557,7 @@
         }
       },
       "storage": {
-        "ssd_gb_month_usd": 0.088,
+        "ssd_gb_month_usd": 0.176,
         "hdd_gb_month_usd": 0.05,
         "nvme_gb_month_usd": 0.138,
         "object_gb_month_usd": 0.023
@@ -745,9 +745,9 @@
         }
       },
       "storage": {
-        "ssd_gb_month_usd": 0.096,
+        "ssd_gb_month_usd": 0.192,
         "hdd_gb_month_usd": 0.054,
-        "nvme_gb_month_usd": 0.138,
+        "nvme_gb_month_usd": 0.276,
         "object_gb_month_usd": 0.025
       },
       "other": {
