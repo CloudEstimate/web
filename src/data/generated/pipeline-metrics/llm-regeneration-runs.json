@@ -6079,5 +6079,44 @@
     },
     "usage_metadata_fields_seen": [],
     "error_message": null
+  },
+  {
+    "workflow_name": "regenerate-explanations",
+    "scheduled_cron": "0 2 * * *",
+    "event_name": "schedule",
+    "run_id": "48316320145",
+    "run_attempt": "1",
+    "actor": "regnard",
+    "ref": "refs/heads/main",
+    "commit_sha": "9f23bb24d9f5b36162d480885296ef1e9da4e18b",
+    "started_at": "2026-12-09T13:48:49.112Z",
+    "completed_at": "2026-12-09T13:48:49.222Z",
+    "duration_ms": 110,
+    "conclusion": "success",
+    "model": "gemini-3.5-flash-lite",
+    "options": {
+      "maxNewExplanations": 0,
+      "timeBudgetMs": 3900000,
+      "concurrency": 24
+    },
+    "work_items_queued": 0,
+    "attempted": 0,
+    "generated": 0,
+    "skipped_existing": 1284,
+    "validation_failures": 0,
+    "llm_api_responses": 0,
+    "llm_api_responses_with_usage_metadata": 0,
+    "llm_api_responses_without_usage_metadata": 0,
+    "llm_api_errors_or_timeouts": 0,
+    "token_usage": {
+      "prompt_token_count": 0,
+      "candidates_token_count": 0,
+      "total_token_count": 0,
+      "cached_content_token_count": 0,
+      "thoughts_token_count": 0,
+      "tool_use_prompt_token_count": 0
+    },
+    "usage_metadata_fields_seen": [],
+    "error_message": null
   }
 ]
