@@ -1,10 +1,10 @@
 {
   "source": "github-actions-explanations-cron",
-  "generated_at": "2026-12-22T08:05:28.078Z",
+  "generated_at": "2026-12-23T07:59:54.376Z",
   "pricing": {
-    "azure": "2026-12-22T08:05:09.811Z",
-    "aws": "2026-12-22T08:05:14.927Z",
-    "gcp": "2026-12-22T08:05:26.327Z"
+    "aws": "2026-12-23T07:57:55.750Z",
+    "gcp": "2026-12-23T07:58:05.613Z",
+    "azure": "2026-12-23T07:59:53.881Z"
   },
   "explanations": {
     "single": "src/data/generated/explanations/single.json",

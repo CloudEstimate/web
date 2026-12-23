@@ -1,6 +1,6 @@
 {
   "cloud": "aws",
-  "retrieved_at": "2026-12-22T08:05:14.927Z",
+  "retrieved_at": "2026-12-23T07:57:55.750Z",
   "regions": {
     "us-east-1": {
       "compute": {
