@@ -10379,5 +10379,71 @@
     "validation_failures": 0,
     "llm_total_token_count": 0,
     "error_message": null
+  },
+  {
+    "workflow_name": "refresh-pricing",
+    "scheduled_cron": "0 2 * * *",
+    "event_name": "schedule",
+    "run_id": "51540634180",
+    "run_attempt": "1",
+    "actor": "regnard",
+    "ref": "refs/heads/main",
+    "commit_sha": "51bc1bd1c940d0b662c6157238e2dd31848f5fbe",
+    "started_at": "2026-12-24T07:57:41.160Z",
+    "completed_at": "2026-12-24T07:58:14.622Z",
+    "duration_ms": 33462,
+    "conclusion": "success",
+    "artifact_source": "github-actions-pricing-cron",
+    "generated_at": "2026-12-24T07:57:41.161Z",
+    "pricing": {
+      "aws": "2026-12-24T07:58:00.100Z",
+      "azure": "2026-12-24T07:58:08.684Z",
+      "gcp": "2026-12-24T07:58:12.917Z"
+    },
+    "providers": {
+      "aws": {
+        "retrieved_at": "2026-12-24T07:58:00.100Z",
+        "regions_count": 4,
+        "duration_ms": 27175
+      },
+      "azure": {
+        "retrieved_at": "2026-12-24T07:58:08.684Z",
+        "regions_count": 4,
+        "duration_ms": 27503
+      },
+      "gcp": {
+        "retrieved_at": "2026-12-24T07:58:12.917Z",
+        "regions_count": 4,
+        "duration_ms": 33460
+      }
+    },
+    "non_llm_provider_api_calls": [
+      "google-cloud-billing-catalog",
+      "aws-public-pricing-offers",
+      "azure-retail-prices"
+    ],
+    "llm_total_token_count": 0,
+    "error_message": null
+  },
+  {
+    "workflow_name": "regenerate-explanations",
+    "scheduled_cron": "0 2 * * *",
+    "event_name": "schedule",
+    "run_id": "51540634180",
+    "run_attempt": "1",
+    "actor": "regnard",
+    "ref": "refs/heads/main",
+    "commit_sha": "51bc1bd1c940d0b662c6157238e2dd31848f5fbe",
+    "started_at": "2026-12-24T07:58:15.075Z",
+    "completed_at": "2026-12-24T07:58:15.226Z",
+    "duration_ms": 151,
+    "conclusion": "success",
+    "artifact_source": "github-actions-explanations-cron",
+    "generated": 0,
+    "attempted": 0,
+    "skipped_existing": 1284,
+    "validation_failures": 0,
+    "llm_total_token_count": 0,
+    "error_message": null
   }
 ]
