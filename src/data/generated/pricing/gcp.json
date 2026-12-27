@@ -1,6 +1,6 @@
 {
   "cloud": "gcp",
-  "retrieved_at": "2026-12-26T07:54:16.657Z",
+  "retrieved_at": "2026-12-27T07:54:07.223Z",
   "regions": {
     "us-central1": {
       "compute": {
